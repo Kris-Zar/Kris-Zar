@@ -133,9 +133,9 @@ class ParthSaxena:
 
 | Platform | Link |
 |:---:|:---:|
-| 🌍 **Portfolio** | [kris-zar.github.io/Portfolio](https://kris-zar.github.io/Portfolio/) |
+| 🌍 **Portfolio** | [kris-zar.github.io/Portfolio](https://parthsaxena.me/) |
 | 💼 **LinkedIn** | [parth-saxena-dev](https://www.linkedin.com/in/parth-saxena-dev) |
-| 📬 **Email** | [lordzar79@gmail.com](mailto:lordzar79@gmail.com) |
+| 📬 **Email** | [lordzar79@gmail.com](mailto:krishu.dev12@gmail.com) |
 
 </div>
 
