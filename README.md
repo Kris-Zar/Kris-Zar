@@ -29,7 +29,8 @@
 | [**Winola AI**](https://github.com/Kris-Zar/Winola-AI) | Ad-creation and campaign-insights UI prototype using sample data | React, TypeScript, Vite | [Static preview](https://kris-zar.github.io/Winola-AI/) |
 | [**MovieRec**](https://github.com/Kris-Zar/Movie-Recommendation-App) | Explore movie recommendations from local MovieLens item similarities and the TMDB catalog | Python, Streamlit, collaborative filtering, TMDB | [Live demo](https://movie-recommendation-app-5j2pzqbjz6wsfpwnjcsuul.streamlit.app/) · [Source and setup](https://github.com/Kris-Zar/Movie-Recommendation-App#run-locally) |
 | [**TrackDown**](https://github.com/Kris-Zar/TrackDown) | Pomodoro study tracker with streaks & visual progress | Vanilla JS, HTML5 Canvas | [▶ Demo](https://kris-zar.github.io/TrackDown/) |
-| [**Heart Disease Prediction**](https://github.com/Kris-Zar/Heart-Disease-Prediction) | 10-year CHD risk model on Framingham data | Logistic Regression, scikit-learn | — |
+| [**Heart Disease Prediction**](https://github.com/Kris-Zar/Heart-Disease-Prediction) | Educational classifier for the Framingham ten-year CHD label; not clinically validated | Logistic Regression, scikit-learn | — |
+| [**ML Study Repo**](https://github.com/Kris-Zar/Machine-Learning-Study-Repo/tree/main/DL) | Learning notebooks: CIFAR-10 CNN, recurrent models, transfer learning and BERT examples | PyTorch, torchvision, scikit-learn | Notebook collection |
 | [**NutriTrack PRO**](https://github.com/Kris-Zar/NutriTrack-PRO) | Full-stack macro tracker with AI food-photo analysis | React, FastAPI, Gemini, MongoDB | [▶ Demo](https://nutritrack-frontend-behf.onrender.com) |
 
 </div>
@@ -49,7 +50,7 @@ class ParthSaxena:
         "AI-powered Full-Stack Apps",
         "Data Visualization & Storytelling"
     ]
-    currently = "Building leakage-safe CHD risk pipeline + NutriTrack AI features"
+    currently = "Model evaluation, PyTorch learning, and full-stack AI prototypes"
     goal      = "Junior ML/DS role where models ship to real users"
     education = "B.Tech — AI & Machine Learning"
 ```
@@ -147,10 +148,10 @@ class ParthSaxena:
 
 ```
 ╔═══════════════════════════════════════════════════════════╗
-║  🔧 CURRENTLY BUILDING                                   ║
-║  › Heart Disease risk pipeline upgrade (leakage-safe)     ║
+║  🔧 CURRENT FOCUS                                         ║
+║  › Heart Disease — train-only preprocessing and evaluation ║
 ║  › NutriTrack PRO — AI food analysis + meal planner       ║
-║  › FraudLens — SHAP explainability improvements           ║
+║  › FraudLens — hybrid scoring and rule transparency       ║
 ╚═══════════════════════════════════════════════════════════╝
 ```
 
